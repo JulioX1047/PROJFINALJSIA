@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas - To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Lista de Tarefas</h1>
+            <p class="subtitle">Organize suas atividades de forma simples e eficiente</p>
+        </header>
+
+        <main>
+            <section class="add-task-section">
+                <form id="task-form">
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="task-input" 
+                            placeholder="Digite uma nova tarefa..." 
+                            required
+                            autocomplete="off"
+                        >
+                        <button type="submit" class="btn-add">
+                            <span class="btn-text">Adicionar</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="filter-section">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todas</button>
+                    <button class="filter-btn" data-filter="pending">Pendentes</button>
+                    <button class="filter-btn" data-filter="completed">Concluídas</button>
+                </div>
+                <div class="task-counter">
+                    <span id="task-count">0 tarefas</span>
+                </div>
+            </section>
+
+            <section class="tasks-section">
+                <ul id="task-list" class="task-list">
+                    <!-- As tarefas serão inseridas aqui dinamicamente -->
+                </ul>
+                <div id="empty-state" class="empty-state">
+                    <div class="empty-icon">📋</div>
+                    <p>Nenhuma tarefa adicionada ainda</p>
+                    <p class="empty-subtitle">Comece adicionando uma nova tarefa acima!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Desenvolvido com ❤️ | Infinity School - Projeto Final</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
